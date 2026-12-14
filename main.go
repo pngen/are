@@ -3,8 +3,10 @@ package main
 import (
 	"fmt"
 //	"os"
-	"time"
+//	"time"
 //	"are/core"
+
+	"are/decision"
 )
 
 // StdLogger implements core.Logger using standard output.
@@ -24,7 +26,7 @@ func (l *StdLogger) Error(msg string, args ...interface{}) {
 }
 
 func main() {
-	fmt.Println("are layer running...")
+	decision.Run()
 /*
 	fmt.Println("Authority Realization Engine (ARE) - Go Port")
 	fmt.Println("Version: 1.0.0")
@@ -47,7 +49,4 @@ func main() {
 
 	os.Exit(0)
 */
-    for {
-        time.Sleep(time.Hour)
-    }
 }
